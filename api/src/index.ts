@@ -1,5 +1,8 @@
-let texto: string;
+import express from "express";
 
-texto = "1234568910";
+const app = express();
+const port = process.env.PORT || 3000;
 
-console.log(texto);
+app.listen(port, () => {
+  console.log(`Server is running on http://localhost:${port}`);
+});
